@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`4acf085`](https://github.com/stdlib-js/stdlib/commit/4acf085967e6496473f2d99eb5843550a98a457d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/pmf` [(#17367)](https://github.com/stdlib-js/stdlib/pull/17367) _(by Razeen Shaheed)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`317d7d0`](https://github.com/stdlib-js/stdlib/commit/317d7d03e3341f9c18c34909118eec7723129c14) - **test:** migrate `stats/base/dists/planck/pmf` to ULP-based assertions [(#15159)](https://github.com/stdlib-js/stdlib/pull/15159) _(by Athan Reines)_
 -   [`f59b324`](https://github.com/stdlib-js/stdlib/commit/f59b324c3c652580e17c4c4baae8168faab8af8c) - **docs:** fix typos and copy-paste errors in `stats` TypeScript declarations [(#12482)](https://github.com/stdlib-js/stdlib/pull/12482) _(by Philipp Burckhardt, Athan Reines)_
 -   [`9a51841`](https://github.com/stdlib-js/stdlib/commit/9a51841213eb13adbd6b8fe36d96c00aac9fbb17) - **bench:** refactor to use string interpolation in `stats/base` [(#11393)](https://github.com/stdlib-js/stdlib/pull/11393) _(by Karan Anand)_
@@ -27,11 +29,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
